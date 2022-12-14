@@ -4,7 +4,6 @@
 
 ![image](https://user-images.githubusercontent.com/120133080/207563778-dba5adda-6025-4ad9-8a42-63da37d0bfc3.png)
 
-<img width="329" alt="image" src="https://user-images.githubusercontent.com/120133080/207564263-3e7e035e-172c-4711-b1f6-43894fe2bf3b.png">
 
 ![image](https://user-images.githubusercontent.com/120133080/207564424-b9a8b03f-7794-4983-8c72-f950dce316ad.png)
 
