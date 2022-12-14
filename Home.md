@@ -1,5 +1,8 @@
+Excerpt of projects and topics taught in school:
 
 ![image](https://user-images.githubusercontent.com/120133080/207566185-51919856-6d13-498c-b9b1-acbbe81e4e72.png)
+
+Please look at https://www.mooc.fi/en/
 
 
 ![image](https://user-images.githubusercontent.com/120133080/207563778-dba5adda-6025-4ad9-8a42-63da37d0bfc3.png)
@@ -15,6 +18,8 @@
 ![image](https://user-images.githubusercontent.com/120133080/207566781-916867f3-f709-42f9-a1ec-3e3dffea793d.png)
 
 ![image](https://user-images.githubusercontent.com/120133080/207567078-e845a88c-edbe-44ba-9a9f-44c166be5e22.png)
+
+![image](https://user-images.githubusercontent.com/120133080/207568861-14d8cbaa-b2ed-41f5-9b72-5a2b92282fbc.png)
 
 ![image](https://user-images.githubusercontent.com/120133080/207568533-9a0d1249-c3d5-4eea-8cac-7650345b3164.png)
 
